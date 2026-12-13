@@ -1,0 +1,7 @@
+operation,elapsed_s,user_s,system_s,peak_RSS_KiB,exit
+extract,1.71,1.56,0.14,124772,0
+reference,0.23,0.20,0.02,48600,0
+k40,0.11,0.08,0.02,34308,0
+scales,1.80,1.67,0.13,64992,0
+window_recheck,0.50,0.40,0.09,139872,0
+figures,3.98,3.81,0.17,178448,0

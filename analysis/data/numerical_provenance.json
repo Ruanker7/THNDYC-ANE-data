@@ -1,0 +1,35 @@
+{
+  "scope": "Identifiers for the archived model calculations. The prediction and scoring scripts require only the CSV files described in README.md.",
+  "source_or_executable_sha256": {
+    "tase_recovered": "dc0761641711b22aac99b16398f93b6e0f1fcd54e04b7d9e463fdddbf8c92881",
+    "model.py": "59ac3e0c68f65375bb3094f483f830192d5c373bcc75a291502797b83bb4e4f7",
+    "kinetics.py": "e582766a55ff34d6587568b21b2482416ab0f9dcea677183d8c2d9c165c0926c",
+    "TEAM executable": "fdef3a7a17a87afc9c7077f3b0561e44baeed8b6e73d7e37e08d1ac48e415b57",
+    "MCNP5 executable": "d7a7231f033db91345bbb8e92239019bec3f458997e22308dbccd503d992e938",
+    "MCNP cross-section directory index (xsdir)": "57fc481073ae0bc213df9a3c517a48f49479236c9c2e87b0c300c6099097b604",
+    "fuel conductivity driver": "2788f91b0d2f712fa70a6e2ea0f032446591c1fa2c9a21d76534f29cf107e608"
+  },
+  "labels": {
+    "model.py": "Heat-pipe component",
+    "kinetics.py": "Adaptive six-group integrator",
+    "tase_recovered": "Solid heat conduction executable recorded during the transfer check"
+  },
+  "kinetics": {
+    "time_step": 0.0001,
+    "strategy": "ADAPTIVE",
+    "enlarge_criterion": 1e-06,
+    "shorten_criterion": 0.0001
+  },
+  "time_step_unit": "s",
+  "transport": {
+    "version_in_outputs": "MCNP5_RSICC, 1.14",
+    "snapshots": [
+      "ref32",
+      "hot0",
+      "hot1",
+      "ref"
+    ],
+    "library_release": null,
+    "note": "The four transport records identify the same executable and directory index. The index digest identifies that file only. A common release of every nuclear data table has not been established."
+  }
+}
